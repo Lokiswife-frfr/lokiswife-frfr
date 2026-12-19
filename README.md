@@ -52,7 +52,7 @@ interests:
 
 ---
 
-## ♛ THE GOLDEN SERPENT
+## ♛ SERPENT
 
 🐍 ━━━━━━━━ ୨୧ ━━━━━━━━ 🐍
 
@@ -104,7 +104,7 @@ specialties:
 
 *"Let's just say your salad is Asgard."*
 
-— Loki, God of Mischief
+— Loki, Employee of The Month
 
 <br/>
 
