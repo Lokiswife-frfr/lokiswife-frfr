@@ -15,7 +15,7 @@
 
 <div align="center">
 
-<img src="./assets/loki-1.webp" width="340" alt="Loki"/>
+<img src="./assets/loki-1.jpg" width="340"/>
 
 *The rightful king of mischief. 🐍*
 
@@ -108,7 +108,7 @@ specialties:
 
 <br/>
 
-<img src="./assets/loki-2.webp" width="340" alt="Loki"/>
+<img src="./assets/loki-2.jpg" width="340"/>
 
 <br/>
 
