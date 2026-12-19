@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101B16,45:174D32,100:C5A34A&height=150&section=header&text=YOUR_USERNAME&fontSize=35&fontColor=E8D18A&fontAlignY=45&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101B16,45:174D32,100:C5A34A&height=150&section=header&text=Rine!&fontSize=35&fontColor=E8D18A&fontAlignY=45&animation=fadeIn" width="100%"/>
 
 ### ᛚᛟᚲᛁ  ·  THE GOD OF STORIES
 
